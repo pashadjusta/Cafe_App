@@ -1,4 +1,4 @@
-# cafe_app
+# BrewPos
 
 A new Flutter project.
 
